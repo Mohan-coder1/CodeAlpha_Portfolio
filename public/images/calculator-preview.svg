@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="calcBg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="50%" stop-color="#0A1026" />
+      <stop offset="100%" stop-color="#080B19" />
+    </linearGradient>
+    <linearGradient id="calcAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <radialGradient id="calcOrb" cx="0.72" cy="0.35" r="0.45">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#050814" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#calcBg)" />
+  <rect width="960" height="540" fill="url(#calcOrb)" />
+
+  <!-- Top App Header -->
+  <rect x="44" y="28" width="872" height="50" rx="14" fill="#0B1328" stroke="#1E293B" />
+  <rect x="64" y="40" width="26" height="26" rx="7" fill="url(#calcAccent)" fill-opacity="0.25" stroke="#22D3EE" />
+  <text x="102" y="58" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Advanced Scientific Calculator</text>
+  <rect x="528" y="38" width="144" height="30" rx="9" fill="#0F172A" stroke="#334155" />
+  <text x="546" y="58" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="12">Standard</text>
+  <rect x="604" y="41" width="65" height="24" rx="7" fill="#22D3EE" fill-opacity="0.2" stroke="#22D3EE" stroke-opacity="0.5" />
+  <text x="614" y="57" fill="#67E8F9" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Scientific</text>
+  <rect x="684" y="38" width="62" height="30" rx="9" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.6" />
+  <text x="700" y="58" fill="#C7D2FE" font-family="monospace" font-size="12" font-weight="700">DEG</text>
+  <rect x="758" y="38" width="138" height="30" rx="9" fill="#0F172A" stroke="#334155" />
+  <text x="774" y="58" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="11">Multiple Themes</text>
+
+  <!-- Calculator Panel -->
+  <rect x="44" y="96" width="570" height="416" rx="18" fill="#0B1328" fill-opacity="0.92" stroke="#334155" />
+
+  <!-- Display Area -->
+  <rect x="68" y="118" width="522" height="106" rx="14" fill="#050914" stroke="#1E293B" />
+  <text x="568" y="148" text-anchor="end" fill="#94A3B8" font-family="monospace" font-size="14">2 × sin(30°) + √144</text>
+  <text x="568" y="198" text-anchor="end" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="40" font-weight="700">13</text>
+
+  <!-- Scientific Keypad Rows -->
+  <g font-family="monospace" font-size="14" font-weight="600" text-anchor="middle">
+    <!-- Row 1 -->
+    <rect x="68" y="242" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="107" y="269" fill="#A5B4FC">sin</text>
+    <rect x="157" y="242" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="196" y="269" fill="#A5B4FC">cos</text>
+    <rect x="246" y="242" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="285" y="269" fill="#A5B4FC">tan</text>
+    <rect x="335" y="242" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="374" y="269" fill="#67E8F9">log</text>
+    <rect x="424" y="242" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="463" y="269" fill="#67E8F9">ln</text>
+    <rect x="513" y="242" width="77" height="44" rx="10" fill="#1E293B" stroke="#334155" />
+    <text x="551" y="269" fill="#F43F5E">AC</text>
+
+    <!-- Row 2 -->
+    <rect x="68" y="298" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="107" y="325" fill="#C4B5FD">π</text>
+    <rect x="157" y="298" width="78" height="44" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="196" y="325" fill="#F8FAFC">7</text>
+    <rect x="246" y="298" width="78" height="44" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="285" y="325" fill="#F8FAFC">8</text>
+    <rect x="335" y="298" width="78" height="44" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="374" y="325" fill="#F8FAFC">9</text>
+    <rect x="424" y="298" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="463" y="325" fill="#22D3EE">÷</text>
+    <rect x="513" y="298" width="77" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="551" y="325" fill="#22D3EE">xʸ</text>
+
+    <!-- Row 3 -->
+    <rect x="68" y="354" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="107" y="381" fill="#C4B5FD">√x</text>
+    <rect x="157" y="354" width="78" height="44" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="196" y="381" fill="#F8FAFC">4</text>
+    <rect x="246" y="354" width="78" height="44" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="285" y="381" fill="#F8FAFC">5</text>
+    <rect x="335" y="354" width="78" height="44" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="374" y="381" fill="#F8FAFC">6</text>
+    <rect x="424" y="354" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="463" y="381" fill="#22D3EE">×</text>
+    <rect x="513" y="354" width="77" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="551" y="381" fill="#22D3EE">n!</text>
+
+    <!-- Row 4 -->
+    <rect x="68" y="410" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="107" y="437" fill="#C4B5FD">( )</text>
+    <rect x="157" y="410" width="78" height="44" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="196" y="437" fill="#F8FAFC">1</text>
+    <rect x="246" y="410" width="78" height="44" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="285" y="437" fill="#F8FAFC">2</text>
+    <rect x="335" y="410" width="78" height="44" rx="10" fill="#0F172A" stroke="#1E293B" />
+    <text x="374" y="437" fill="#F8FAFC">3</text>
+    <rect x="424" y="410" width="78" height="44" rx="10" fill="#131C36" stroke="#1E293B" />
+    <text x="463" y="437" fill="#22D3EE">−</text>
+    <rect x="513" y="410" width="77" height="82" rx="10" fill="url(#calcAccent)" />
+    <text x="551" y="457" fill="#04060D" font-size="22">=</text>
+
+    <!-- Row 5 -->
+    <rect x="68" y="466" width="78" height="26" rx="8" fill="#131C36" stroke="#1E293B" />
+    <text x="107" y="483" fill="#94A3B8" font-size="11">mod</text>
+    <rect x="157" y="466" width="167" height="26" rx="8" fill="#0F172A" stroke="#1E293B" />
+    <text x="240" y="483" fill="#F8FAFC" font-size="12">0</text>
+    <rect x="335" y="466" width="78" height="26" rx="8" fill="#0F172A" stroke="#1E293B" />
+    <text x="374" y="483" fill="#F8FAFC" font-size="12">.</text>
+    <rect x="424" y="466" width="78" height="26" rx="8" fill="#131C36" stroke="#1E293B" />
+    <text x="463" y="483" fill="#22D3EE" font-size="14">+</text>
+  </g>
+
+  <!-- History Panel -->
+  <rect x="634" y="96" width="282" height="416" rx="18" fill="#0B1328" fill-opacity="0.92" stroke="#334155" />
+  <text x="658" y="132" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Calculation History</text>
+  <text x="658" y="152" fill="#64748B" font-family="monospace" font-size="11">KEYBOARD • DEG/RAD • THEMES</text>
+
+  <rect x="656" y="174" width="238" height="68" rx="12" fill="#070B18" stroke="#1E293B" />
+  <text x="876" y="198" text-anchor="end" fill="#94A3B8" font-family="monospace" font-size="11">2 × sin(30°) + √144</text>
+  <text x="876" y="226" text-anchor="end" fill="#22D3EE" font-family="system-ui,sans-serif" font-size="20" font-weight="700">13</text>
+
+  <rect x="656" y="256" width="238" height="68" rx="12" fill="#070B18" stroke="#1E293B" />
+  <text x="876" y="280" text-anchor="end" fill="#94A3B8" font-family="monospace" font-size="11">log(1000) × 5</text>
+  <text x="876" y="308" text-anchor="end" fill="#A855F7" font-family="system-ui,sans-serif" font-size="20" font-weight="700">15</text>
+
+  <rect x="656" y="338" width="238" height="68" rx="12" fill="#070B18" stroke="#1E293B" />
+  <text x="876" y="362" text-anchor="end" fill="#94A3B8" font-family="monospace" font-size="11">2^3^2</text>
+  <text x="876" y="390" text-anchor="end" fill="#38BDF8" font-family="system-ui,sans-serif" font-size="20" font-weight="700">512</text>
+
+  <rect x="656" y="424" width="238" height="66" rx="12" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.35" />
+  <text x="674" y="451" fill="#C7D2FE" font-family="monospace" font-size="11">HTML • CSS • JAVASCRIPT</text>
+  <text x="674" y="472" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="12">Responsive scientific UI</text>
+</svg>

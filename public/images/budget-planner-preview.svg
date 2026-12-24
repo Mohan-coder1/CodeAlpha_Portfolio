@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bpBg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="55%" stop-color="#0B1126" />
+      <stop offset="100%" stop-color="#060916" />
+    </linearGradient>
+    <radialGradient id="bpGlow" cx="0.6" cy="0.45" r="0.48">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#050814" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bpBg)" />
+  <rect width="960" height="540" fill="url(#bpGlow)" />
+
+  <!-- Top Bar -->
+  <rect x="36" y="28" width="888" height="48" rx="12" fill="#0B1328" stroke="#1E293B" />
+  <circle cx="62" cy="52" r="6" fill="#818CF8" />
+  <text x="80" y="57" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Simple Budget Planner</text>
+  <text x="272" y="57" fill="#A5B4FC" font-family="monospace" font-size="11">PERSONAL FINANCE MANAGEMENT MODULES</text>
+  <rect x="708" y="39" width="196" height="26" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.4" />
+  <text x="726" y="56" fill="#C7D2FE" font-family="monospace" font-size="11">REACT + DRF + POSTGRES</text>
+
+  <!-- 6 Module Cards Grid -->
+  <g>
+    <!-- Row 1 -->
+    <rect x="36" y="102" width="280" height="170" rx="16" fill="#0B1328" fill-opacity="0.92" stroke="#22D3EE" stroke-opacity="0.32" />
+    <text x="60" y="138" fill="#67E8F9" font-family="monospace" font-size="11">MODULE 01</text>
+    <text x="60" y="172" fill="#FFFFFF" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Accounts</text>
+    <text x="60" y="206" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">Manage financial account records</text>
+    <text x="60" y="226" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">and categorize balances.</text>
+
+    <rect x="340" y="102" width="280" height="170" rx="16" fill="#0B1328" fill-opacity="0.92" stroke="#818CF8" stroke-opacity="0.32" />
+    <text x="364" y="138" fill="#A5B4FC" font-family="monospace" font-size="11">MODULE 02</text>
+    <text x="364" y="172" fill="#FFFFFF" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Income</text>
+    <text x="364" y="206" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">Log and organize incoming</text>
+    <text x="364" y="226" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">financial records.</text>
+
+    <rect x="644" y="102" width="280" height="170" rx="16" fill="#0B1328" fill-opacity="0.92" stroke="#A855F7" stroke-opacity="0.32" />
+    <text x="668" y="138" fill="#D8B4FE" font-family="monospace" font-size="11">MODULE 03</text>
+    <text x="668" y="172" fill="#FFFFFF" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Expenses</text>
+    <text x="668" y="206" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">Track personal spending items</text>
+    <text x="668" y="226" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">across categories.</text>
+
+    <!-- Row 2 -->
+    <rect x="36" y="294" width="280" height="170" rx="16" fill="#0B1328" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.32" />
+    <text x="60" y="330" fill="#7DD3FC" font-family="monospace" font-size="11">MODULE 04</text>
+    <text x="60" y="364" fill="#FFFFFF" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Budgets</text>
+    <text x="60" y="398" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">Plan and monitor personal</text>
+    <text x="60" y="418" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">budget allocations.</text>
+
+    <rect x="340" y="294" width="280" height="170" rx="16" fill="#0B1328" fill-opacity="0.92" stroke="#22D3EE" stroke-opacity="0.32" />
+    <text x="364" y="330" fill="#67E8F9" font-family="monospace" font-size="11">MODULE 05</text>
+    <text x="364" y="364" fill="#FFFFFF" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Goals</text>
+    <text x="364" y="398" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">Define and follow savings</text>
+    <text x="364" y="418" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">and financial targets.</text>
+
+    <rect x="644" y="294" width="280" height="170" rx="16" fill="#0B1328" fill-opacity="0.92" stroke="#818CF8" stroke-opacity="0.32" />
+    <text x="668" y="330" fill="#A5B4FC" font-family="monospace" font-size="11">MODULE 06</text>
+    <text x="668" y="364" fill="#FFFFFF" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Dashboard</text>
+    <text x="668" y="398" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">Unified overview of records</text>
+    <text x="668" y="418" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">and active budgets.</text>
+  </g>
+
+  <text x="36" y="502" fill="#64748B" font-family="monospace" font-size="11">STACK: REACT • VITE • DJANGO REST FRAMEWORK • POSTGRESQL</text>
+</svg>

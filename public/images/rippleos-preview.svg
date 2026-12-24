@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="rpBg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050A17" />
+      <stop offset="55%" stop-color="#09132B" />
+      <stop offset="100%" stop-color="#050814" />
+    </linearGradient>
+    <radialGradient id="rpGlow" cx="0.5" cy="0.5" r="0.48">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#050A17" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#rpBg)" />
+  <rect width="960" height="540" fill="url(#rpGlow)" />
+
+  <!-- Header -->
+  <rect x="36" y="28" width="888" height="48" rx="12" fill="#0B1328" stroke="#1E293B" />
+  <circle cx="62" cy="52" r="6" fill="#22D3EE" />
+  <text x="80" y="57" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="15" font-weight="700">RIPPLEOS – Consequence Simulation Platform</text>
+  <rect x="698" y="39" width="206" height="26" rx="8" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.4" />
+  <text x="716" y="56" fill="#67E8F9" font-family="monospace" font-size="11">DECOUPLED ARCHITECTURE</text>
+
+  <!-- Frontend Architecture Panel -->
+  <rect x="36" y="102" width="388" height="398" rx="16" fill="#0B1328" fill-opacity="0.9" stroke="#22D3EE" stroke-opacity="0.35" />
+  <text x="64" y="140" fill="#67E8F9" font-family="monospace" font-size="12">FRONTEND LAYER</text>
+  <text x="64" y="172" fill="#FFFFFF" font-family="system-ui,sans-serif" font-size="22" font-weight="700">rippleos-frontend</text>
+  <text x="64" y="198" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">Separate client application</text>
+
+  <rect x="64" y="228" width="332" height="56" rx="12" fill="#0F172A" stroke="#1E293B" />
+  <text x="84" y="254" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="14" font-weight="600">React</text>
+  <text x="84" y="272" fill="#94A3B8" font-family="monospace" font-size="11">Component-based UI views</text>
+
+  <rect x="64" y="300" width="332" height="56" rx="12" fill="#0F172A" stroke="#1E293B" />
+  <text x="84" y="326" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="14" font-weight="600">TypeScript</text>
+  <text x="84" y="344" fill="#94A3B8" font-family="monospace" font-size="11">Typed application models</text>
+
+  <rect x="64" y="372" width="332" height="96" rx="12" fill="#070C1B" stroke="#22D3EE" stroke-opacity="0.22" />
+  <text x="84" y="402" fill="#67E8F9" font-family="monospace" font-size="11">RESPONSIBILITY</text>
+  <text x="84" y="426" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="13">Interactive platform interface</text>
+  <text x="84" y="448" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="13">communicating with backend APIs</text>
+
+  <!-- Connector Arrow -->
+  <line x1="436" y1="301" x2="524" y2="301" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="6 5" />
+  <rect x="444" y="279" width="72" height="44" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5" />
+  <text x="480" y="305" text-anchor="middle" fill="#67E8F9" font-family="monospace" font-size="11">API</text>
+
+  <!-- Backend Architecture Panel -->
+  <rect x="536" y="102" width="388" height="398" rx="16" fill="#0B1328" fill-opacity="0.9" stroke="#818CF8" stroke-opacity="0.4" />
+  <text x="564" y="140" fill="#A5B4FC" font-family="monospace" font-size="12">BACKEND &amp; DATA LAYER</text>
+  <text x="564" y="172" fill="#FFFFFF" font-family="system-ui,sans-serif" font-size="22" font-weight="700">rippleos-backend</text>
+  <text x="564" y="198" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="13">Separate server architecture</text>
+
+  <rect x="564" y="228" width="332" height="56" rx="12" fill="#0F172A" stroke="#1E293B" />
+  <text x="584" y="254" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="14" font-weight="600">Python</text>
+  <text x="584" y="272" fill="#94A3B8" font-family="monospace" font-size="11">Consequence simulation &amp; API logic</text>
+
+  <rect x="564" y="300" width="332" height="56" rx="12" fill="#0F172A" stroke="#1E293B" />
+  <text x="584" y="326" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="14" font-weight="600">PostgreSQL</text>
+  <text x="584" y="344" fill="#94A3B8" font-family="monospace" font-size="11">Relational application database</text>
+
+  <rect x="564" y="372" width="332" height="96" rx="12" fill="#070C1B" stroke="#818CF8" stroke-opacity="0.24" />
+  <text x="584" y="402" fill="#A5B4FC" font-family="monospace" font-size="11">ARCHITECTURE NOTE</text>
+  <text x="584" y="426" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="13">Independent frontend and backend</text>
+  <text x="584" y="448" fill="#CBD5E1" font-family="system-ui,sans-serif" font-size="13">folders within RIPPLEOS</text>
+</svg>

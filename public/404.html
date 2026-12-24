@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting — Mohan A. | 3D Developer Portfolio</title>
+    <script>
+      // Preserve single-page route context on GitHub Pages refresh
+      (function () {
+        var repoBase = '/CodeAlpha_Portfolio/';
+        var pathname = window.location.pathname || '/';
+        var search = window.location.search || '';
+        var hash = window.location.hash || '';
+        if (!pathname.startsWith(repoBase)) {
+          window.location.replace(repoBase + hash);
+          return;
+        }
+        var relative = pathname.slice(repoBase.length).replace(/^\/+|\/+$/g, '');
+        var targetHash = hash || (relative ? '#' + relative : '');
+        window.location.replace(repoBase + search + targetHash);
+      })();
+    </script>
+  </head>
+  <body style="background:#04060d;color:#e2e8f0;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;">
+    <p>Redirecting to Mohan A. Portfolio…</p>
+  </body>
+</html>
